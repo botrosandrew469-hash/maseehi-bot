@@ -1,0 +1,115 @@
+:root {
+  --purple: #4a148c;
+  --gold: #d4af37;
+  --bg: #f0f2f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  background: var(--bg);
+  direction: rtl;
+}
+
+.screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* شاشة الدخول */
+.auth-card {
+  background: #fff;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+  border-radius: 25px;
+  border-top: 8px solid var(--gold);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.cross-icon {
+  font-size: 60px;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.role-selection {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.role-option {
+  flex: 1;
+  cursor: pointer;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.role-option.active {
+  border-color: var(--gold);
+  background: #fff9e6;
+  color: var(--purple);
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--purple);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* التطبيق */
+.sidebar {
+  width: 280px;
+  background: var(--purple);
+  color: #fff;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chat-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #e5ddd5;
+}
+
+.messages-container {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.user-msg {
+  align-self: flex-start;
+  ba

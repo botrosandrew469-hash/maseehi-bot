@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaseehiBot | المنظومة الأرثوذكسية</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة الدخول -->
+<div id="auth-screen" class="screen">
+  <div class="auth-card">
+    <i class="fas fa-cross cross-icon"></i>
+    <h2>مسيحي بوت</h2>
+    <p>اختر صفتك للدخول</p>
+
+    <div class="role-selection">
+      <div class="role-option active" data-role="مخدوم">
+        <i class="fas fa-user"></i><span>مخدوم</span>
+      </div>
+      <div class="role-option" data-role="خادم">
+        <i class="fas fa-user-graduate"></i><span>خادم</span>
+      </div>
+      <div class="role-option" data-role="أب كاهن">
+        <i class="fas fa-user-tie"></i><span>أب كاهن</span>
+      </div>
+    </div>
+
+    <input type="text" id="username" placeholder="اسمك">
+    <button onclick="handleLogin()" class="login-btn">دخول</button>
+  </div>
+</div>
+
+<!-- التطبيق -->
+<div id="main-app" class="screen hidden">
+  <aside class="sidebar">
+    <div>
+      <i class="fas fa-church"></i>
+      <div id="display-role"></div>
+    </div>
+
+    <div class="verse-box">
+      <p>"أستطيع كل شيء في المسيح الذي يقويني"</p>
+      <small>(في 4:13)</small>
+    </div>
+
+    <button onclick="location.reload()" class="logout-btn">تسجيل خروج</button>
+  </aside>
+
+  <main class="chat-main">
+    <div id="chat-messages" class="messages-container">
+      <div class="ai-msg">
+        بنعمة ربنا، أنا جاهز أجاوب من مرجع الأنبا تكلا ✝️
+      </div>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="user-input"
+             placeholder="اكتب سؤالك هنا..."
+             onkeydown="if(event.key==='Enter') sendMessage()">
+      <button onclick="sendMessage()">
+        <i class="fas fa-paper-plane"></i>
+      </button>
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
